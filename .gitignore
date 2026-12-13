@@ -1,0 +1,9 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcresult
+/Configuration/Signing.local.xcconfig
+*.mobileprovision
+*.p12

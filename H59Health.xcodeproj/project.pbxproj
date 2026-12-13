@@ -1,0 +1,474 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1E88C17A4A50FA05489A9AEE /* Transport.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2159A2D28DE21002CF124AB /* Transport.swift */; };
+		29B965569E9F97B4526243B5 /* HealthWriterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 861C5A653916BADE46B900D8 /* HealthWriterTests.swift */; };
+		40F75845FCE6B4EA77B14B59 /* LocalState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 579C9063B5A0A18810948B1B /* LocalState.swift */; };
+		54F7938C45D604E8E7F34D09 /* CoordinatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30618A6342EA29F56B40AA0A /* CoordinatorTests.swift */; };
+		8FC9E556BE87866A97EE8483 /* BandCore in Frameworks */ = {isa = PBXBuildFile; productRef = 7AC060786D9059274E0C950B /* BandCore */; };
+		9997638CAF485263FF8A91AE /* H59HealthApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE1B5DC83B8DE98CF5969CB4 /* H59HealthApp.swift */; };
+		C4DD85A1E57348EF8C6388EE /* SyncCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C18FA7950B19B9ECC3C45FA8 /* SyncCoordinator.swift */; };
+		D29958CF73D93C037CDA179E /* HealthWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B15FA1D772D87183AA07D73 /* HealthWriter.swift */; };
+		FF6CF66429C027ADA9A32E01 /* BandCore in Frameworks */ = {isa = PBXBuildFile; productRef = 2361805F01451F388D7FC351 /* BandCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F61E774EF7B6B58AAC46C693 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6BFEB5A6580B0A5B51408F13 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D86B8EE39D9E4DD103EB64F0;
+			remoteInfo = H59Health;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		30618A6342EA29F56B40AA0A /* CoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoordinatorTests.swift; sourceTree = "<group>"; };
+		579C9063B5A0A18810948B1B /* LocalState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalState.swift; sourceTree = "<group>"; };
+		6B15FA1D772D87183AA07D73 /* HealthWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthWriter.swift; sourceTree = "<group>"; };
+		861C5A653916BADE46B900D8 /* HealthWriterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthWriterTests.swift; sourceTree = "<group>"; };
+		8B7FA338E5D2F5AB29E8BC31 /* H59Health.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = H59Health.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA90CAABC90C60FB28DA9D4A /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		BB256FCBE3443CCA3176BF39 /* BandCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = BandCore; path = BandCore; sourceTree = SOURCE_ROOT; };
+		BE1B5DC83B8DE98CF5969CB4 /* H59HealthApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = H59HealthApp.swift; sourceTree = "<group>"; };
+		C18FA7950B19B9ECC3C45FA8 /* SyncCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncCoordinator.swift; sourceTree = "<group>"; };
+		DEB5A4D5B7DFF8EEC864ADDB /* H59HealthTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = H59HealthTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2159A2D28DE21002CF124AB /* Transport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transport.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		10A5457D33428097A1D3733F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FC9E556BE87866A97EE8483 /* BandCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A047CCFE77C37E433DEF8E34 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF6CF66429C027ADA9A32E01 /* BandCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6EA0B3A7B55BA1DC96417415 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				BB256FCBE3443CCA3176BF39 /* BandCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		98BDFCAD7295DCED6DF82AEC /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BE1B5DC83B8DE98CF5969CB4 /* H59HealthApp.swift */,
+				6B15FA1D772D87183AA07D73 /* HealthWriter.swift */,
+				579C9063B5A0A18810948B1B /* LocalState.swift */,
+				C18FA7950B19B9ECC3C45FA8 /* SyncCoordinator.swift */,
+				F2159A2D28DE21002CF124AB /* Transport.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C3E830D8FEE2A8DD68D69765 /* AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				30618A6342EA29F56B40AA0A /* CoordinatorTests.swift */,
+				861C5A653916BADE46B900D8 /* HealthWriterTests.swift */,
+			);
+			path = AppTests;
+			sourceTree = "<group>";
+		};
+		C4A1A8001886DC5095619318 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8B7FA338E5D2F5AB29E8BC31 /* H59Health.app */,
+				DEB5A4D5B7DFF8EEC864ADDB /* H59HealthTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C68931ADD94CBD9CA6A3D316 = {
+			isa = PBXGroup;
+			children = (
+				98BDFCAD7295DCED6DF82AEC /* App */,
+				C3E830D8FEE2A8DD68D69765 /* AppTests */,
+				FB9E3D54D21743EC6758A439 /* Configuration */,
+				6EA0B3A7B55BA1DC96417415 /* Packages */,
+				C4A1A8001886DC5095619318 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FB9E3D54D21743EC6758A439 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				AA90CAABC90C60FB28DA9D4A /* Signing.xcconfig */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9F0AC4254F368F1592BA9915 /* H59HealthTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 789B62BA03F7F62FA3B2816B /* Build configuration list for PBXNativeTarget "H59HealthTests" */;
+			buildPhases = (
+				0E075F4A0B482740F80DB53B /* Sources */,
+				A047CCFE77C37E433DEF8E34 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C1B719BEE539EDA700F44D7B /* PBXTargetDependency */,
+			);
+			name = H59HealthTests;
+			packageProductDependencies = (
+				2361805F01451F388D7FC351 /* BandCore */,
+			);
+			productName = H59HealthTests;
+			productReference = DEB5A4D5B7DFF8EEC864ADDB /* H59HealthTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D86B8EE39D9E4DD103EB64F0 /* H59Health */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B38CA8D8D90D2B6090FED765 /* Build configuration list for PBXNativeTarget "H59Health" */;
+			buildPhases = (
+				5BEB19823295253D4DED47ED /* Sources */,
+				10A5457D33428097A1D3733F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = H59Health;
+			packageProductDependencies = (
+				7AC060786D9059274E0C950B /* BandCore */,
+			);
+			productName = H59Health;
+			productReference = 8B7FA338E5D2F5AB29E8BC31 /* H59Health.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6BFEB5A6580B0A5B51408F13 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					D86B8EE39D9E4DD103EB64F0 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 7C10A65426E62D44433E6D77 /* Build configuration list for PBXProject "H59Health" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C68931ADD94CBD9CA6A3D316;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				68DFF5629C3B0B090E0E2CF0 /* XCLocalSwiftPackageReference "BandCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C4A1A8001886DC5095619318 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D86B8EE39D9E4DD103EB64F0 /* H59Health */,
+				9F0AC4254F368F1592BA9915 /* H59HealthTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0E075F4A0B482740F80DB53B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				54F7938C45D604E8E7F34D09 /* CoordinatorTests.swift in Sources */,
+				29B965569E9F97B4526243B5 /* HealthWriterTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BEB19823295253D4DED47ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9997638CAF485263FF8A91AE /* H59HealthApp.swift in Sources */,
+				D29958CF73D93C037CDA179E /* HealthWriter.swift in Sources */,
+				40F75845FCE6B4EA77B14B59 /* LocalState.swift in Sources */,
+				C4DD85A1E57348EF8C6388EE /* SyncCoordinator.swift in Sources */,
+				1E88C17A4A50FA05489A9AEE /* Transport.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C1B719BEE539EDA700F44D7B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D86B8EE39D9E4DD103EB64F0 /* H59Health */;
+			targetProxy = F61E774EF7B6B58AAC46C693 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3E5B6E3E4E0F571582DA892D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/H59Health.app/H59Health";
+			};
+			name = Release;
+		};
+		4274D52A08022D3C21005065 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA90CAABC90C60FB28DA9D4A /* Signing.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/H59Health.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.h59health.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		42C33B62532F42E4705FB7F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8A2E6E4E9D2A862DB4B2CBF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/H59Health.app/H59Health";
+			};
+			name = Debug;
+		};
+		9AB63371EDDAE34BB56EB40C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA90CAABC90C60FB28DA9D4A /* Signing.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/H59Health.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.h59health.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		DA52BA3300D9807ACEB04C29 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		789B62BA03F7F62FA3B2816B /* Build configuration list for PBXNativeTarget "H59HealthTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A2E6E4E9D2A862DB4B2CBF9 /* Debug */,
+				3E5B6E3E4E0F571582DA892D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7C10A65426E62D44433E6D77 /* Build configuration list for PBXProject "H59Health" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				42C33B62532F42E4705FB7F1 /* Debug */,
+				DA52BA3300D9807ACEB04C29 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B38CA8D8D90D2B6090FED765 /* Build configuration list for PBXNativeTarget "H59Health" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4274D52A08022D3C21005065 /* Debug */,
+				9AB63371EDDAE34BB56EB40C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		68DFF5629C3B0B090E0E2CF0 /* XCLocalSwiftPackageReference "BandCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = BandCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2361805F01451F388D7FC351 /* BandCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BandCore;
+		};
+		7AC060786D9059274E0C950B /* BandCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BandCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6BFEB5A6580B0A5B51408F13 /* Project object */;
+}

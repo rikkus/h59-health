@@ -1,0 +1,2 @@
+// Keep developer account and team configuration on the build machine.
+#include? "Signing.local.xcconfig"

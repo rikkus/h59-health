@@ -1,0 +1,46 @@
+name: H59Health
+options:
+  deploymentTarget:
+    iOS: "17.0"
+packages:
+  BandCore:
+    path: BandCore
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+targets:
+  H59Health:
+    type: application
+    platform: iOS
+    configFiles:
+      Debug: Configuration/Signing.xcconfig
+      Release: Configuration/Signing.xcconfig
+    sources:
+      - path: App
+        excludes: [Info.plist, H59Health.entitlements]
+    dependencies:
+      - package: BandCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.h59health.ios
+        INFOPLIST_FILE: App/Info.plist
+        CODE_SIGN_ENTITLEMENTS: App/H59Health.entitlements
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: 1
+  H59HealthTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [AppTests]
+    dependencies:
+      - target: H59Health
+      - package: BandCore
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  H59Health:
+    build:
+      targets:
+        H59Health: all
+    test:
+      targets: [H59HealthTests]
